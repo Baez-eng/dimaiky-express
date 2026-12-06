@@ -1,0 +1,1053 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #101010;
+    color: #fff;
+}
+
+/* ENCABEZADO */
+.header {
+    min-height: 85px;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    background: #080808;
+    border-bottom: 2px solid #e32636;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo, .footer-logo {
+    color: white;
+    font-size: 24px;
+    font-weight: 900;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.logo span, .footer-logo span {
+    color: #e32636;
+}
+
+.nav {
+    display: flex;
+    gap: 27px;
+    flex-wrap: wrap;
+}
+
+.nav a {
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.nav a:hover {
+    color: #e32636;
+}
+
+.header-button {
+    background: #e32636;
+    color: white;
+    padding: 13px 18px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.header-button:hover {
+    background: #b81727;
+}
+
+/* BOTONES */
+.btn-primary, .btn-secondary {
+    display: inline-block;
+    padding: 16px 24px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn-primary {
+    background: #e32636;
+    color: white;
+    border: 1px solid #e32636;
+}
+
+.btn-primary:hover {
+    background: #b81727;
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    border: 1px solid white;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: white;
+    color: black;
+}
+
+/* PORTADA PRINCIPAL */
+.hero {
+    min-height: 680px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background-color: #111;
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, .94),
+            rgba(0, 0, 0, .55),
+            rgba(0, 0, 0, .15)
+        ),
+        url("https://images.unsplash.com/photo-1774978236819-1cfbb59793c0?auto=format&fit=crop&fm=jpg&q=85&w=2000");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(0,0,0,.20), transparent);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 760px;
+}
+
+.hero-tag, .section-tag {
+    color: #e32636;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.08;
+    font-weight: 900;
+    margin: 25px 0;
+}
+
+.hero h1 span,
+.section-heading h2 span,
+.contact h2 span {
+    color: #e32636;
+}
+
+.hero-content > p {
+    max-width: 550px;
+    color: #ddd;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero-note {
+    margin-top: 40px;
+    color: #ccc;
+    font-size: 14px;
+}
+
+.hero-note span {
+    font-size: 24px;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+/* SECCIONES */
+.section {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.section-heading h2 {
+    font-size: clamp(30px, 4vw, 43px);
+    margin: 18px 0;
+    font-weight: 900;
+}
+
+.section-heading > p {
+    color: #aaa;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* SERVICIOS */
+.services {
+    background: #111;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.service-card {
+    padding: 40px 25px;
+    background: #1b1b1b;
+    border: 1px solid #303030;
+    border-bottom: 3px solid #e32636;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #e32636;
+}
+
+.service-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* ZONAS Y TARIFAS */
+.tarifas {
+    background: #151515;
+}
+
+.tarifas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1150px;
+    margin: auto auto 35px;
+}
+
+.tarifa-card {
+    padding: 30px 18px;
+    background: #202020;
+    border: 1px solid #363636;
+    border-left: 4px solid #e32636;
+    border-radius: 6px;
+    transition: .3s;
+}
+
+.tarifa-card:hover {
+    transform: translateY(-5px);
+    border-color: #e32636;
+}
+
+.tarifa-card h3 {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.tarifa-card p {
+    color: #e32636;
+    font-size: 21px;
+    font-weight: 900;
+}
+
+.tarifas-note {
+    color: #aaa;
+    margin: 25px 0;
+    line-height: 1.6;
+}
+
+/* CONTACTO */
+.contact {
+    padding: 100px 8%;
+    text-align: center;
+    background: #0d0d0d;
+}
+
+.contact h2 {
+    font-size: clamp(30px, 4vw, 43px);
+    margin: 20px 0;
+}
+
+.contact > p {
+    color: #bbb;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.contact .phone {
+    margin: 25px 0 0;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    padding: 35px 8%;
+    text-align: center;
+    background: #050505;
+    border-top: 2px solid #e32636;
+}
+
+footer > p {
+    color: #999;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+footer .copyright {
+    margin-top: 25px;
+    font-size: 11px;
+}
+
+/* WHATSAPP */
+.whatsapp-float {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 200;
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #20c76a;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 900;
+    box-shadow: 0 5px 20px rgba(0,0,0,.4);
+    transition: .3s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+/* TABLETS */
+@media (max-width: 950px) {
+    .header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .services-grid,
+    .tarifas-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* CELULARES */
+@media (max-width: 600px) {
+    .header {
+        position: relative;
+        padding: 20px 5%;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav {
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .nav a {
+        font-size: 11px;
+    }
+
+    .header-button {
+        display: none;
+    }
+
+    .hero {
+        min-height: 600px;
+        padding: 75px 6%;
+        background-position: 60% center;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-content > p {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons a {
+        text-align: center;
+    }
+
+    .section {
+        padding: 75px 6%;
+    }
+
+    .services-grid,
+    .tarifas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact {
+        padding: 75px 6%;
+    }
+}
+
+
+/* FORMULARIO DE SOLICITUDES */
+.delivery-form {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 30px;
+    background: #151515;
+    border: 1px solid #333;
+    border-radius: 16px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.delivery-form label {
+    color: #fff;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.delivery-form input,
+.delivery-form select,
+.delivery-form textarea {
+    width: 100%;
+    padding: 14px;
+    background: #222;
+    color: #fff;
+    border: 1px solid #444;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+}
+
+.delivery-form input:focus,
+.delivery-form select:focus,
+.delivery-form textarea:focus {
+    border-color: #e32636;
+    box-shadow: 0 0 0 2px rgba(227, 38, 54, 0.15);
+}
+
+.delivery-form textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.delivery-form button {
+    width: 100%;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.business-hours {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #202020;
+    border-left: 4px solid #e32636;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+.business-hours h3 {
+    color: #e32636;
+    margin-bottom: 12px;
+}
+
+.business-hours strong {
+    display: block;
+    color: #fff;
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+@media (max-width: 600px) {
+    .delivery-form {
+        padding: 20px 15px;
+    }
+
+    .business-hours {
+        padding: 20px;
+    }
+}
+
+/* MOTO ANIMADA DIMAIKY EXPRESS */
+
+.delivery-bike {
+    position: fixed;
+    bottom: 18px;
+    left: -320px;
+    width: 100px;
+    z-index: 9999;
+    pointer-events: none;
+    animation: moto-recorrido 16s linear infinite;
+}
+
+.bike-svg {
+    width: 100%;
+    display: block;
+    filter: drop-shadow(0 8px 8px rgba(0, 0, 0, 0.5));
+}
+
+.wheel {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: rueda-girando 0.5s linear infinite;
+}
+
+.bike-shadow {
+    position: absolute;
+    bottom: 4px;
+    left: 55px;
+    width: 180px;
+    height: 12px;
+    background: rgba(0, 0, 0, 0.45);
+    filter: blur(7px);
+    border-radius: 50%;
+}
+
+@keyframes rueda-girando {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes moto-recorrido {
+    0% {
+        left: -320px;
+        transform: translateY(0);
+    }
+
+    10% {
+        transform: translateY(-4px);
+    }
+
+    20% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-3px);
+    }
+
+    60% {
+        transform: translateY(0);
+    }
+
+    100% {
+        left: 110%;
+        transform: translateY(0);
+    }
+}
+
+
+/* ANIMACION DE BIENVENIDA DIMAIKY */
+
+#intro {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: #080808;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    animation: introExit 0.8s ease 3.5s forwards;
+}
+
+.intro-content h1 {
+    color: #ffffff;
+    font-size: clamp(2rem, 7vw, 4.5rem);
+    font-weight: 900;
+    letter-spacing: 4px;
+    animation: introTitle 1s ease both;
+}
+
+.intro-content h1 span {
+    color: #e50914;
+}
+
+.intro-line {
+    width: 0;
+    height: 4px;
+    background: #e50914;
+    margin: 15px auto;
+    animation: introLine 1s ease 0.5s forwards;
+}
+
+.intro-content p {
+    color: #ffffff;
+    letter-spacing: 3px;
+    font-size: 13px;
+    animation: introTitle 1s ease 0.8s both;
+}
+
+.intro-bike {
+    font-size: 65px;
+    margin-top: 25px;
+    animation: bikeEntrance 1.5s ease 0.5s both;
+}
+
+@keyframes introTitle {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes introLine {
+    to {
+        width: 180px;
+    }
+}
+
+@keyframes bikeEntrance {
+    from {
+        opacity: 0;
+        transform: translateX(180px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes introExit {
+    to {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+    }
+}
+
+
+/* CLUB DIMAIKY - DETALLES DORADOS PREMIUM */
+
+.club-benefit h3 {
+    background: linear-gradient(
+        120deg,
+        #fff2b0,
+        #d6a83c,
+        #fff4c2,
+        #b8860b
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: #e8bd55;
+    font-weight: 900;
+    text-shadow: 0 0 18px rgba(230, 185, 75, 0.15);
+}
+
+.club-featured {
+    border: 1px solid #d6a83c;
+    box-shadow: 0 0 22px rgba(214, 168, 60, 0.13);
+}
+
+.club-featured .club-icon {
+    filter: drop-shadow(0 0 9px rgba(255, 205, 80, 0.5));
+}
+
+.club-icon {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.club-benefit:hover .club-icon {
+    transform: scale(1.2);
+}
+
+.club-tag {
+    color: #e8bd55;
+}
+
+/* =========================================
+   CLUB DIMAIKY - DISEÑO PREMIUM
+========================================= */
+
+.club-section {
+    padding: 100px 8%;
+    background:
+        radial-gradient(circle at top, rgba(214,168,60,.08), transparent 45%),
+        #101010;
+    text-align: center;
+}
+
+.club-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.club-heading {
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.club-tag {
+    display: inline-block;
+    color: #e8bd55;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.club-heading h2 {
+    font-size: clamp(35px, 5vw, 52px);
+    font-weight: 900;
+    margin: 18px 0;
+    color: #fff;
+}
+
+.club-heading h2 span {
+    color: #e32636;
+}
+
+.club-heading p {
+    color: #aaa;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* TARJETA PRINCIPAL */
+
+.club-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 50px;
+    margin-bottom: 35px;
+    text-align: left;
+    background:
+        linear-gradient(120deg, rgba(227,38,54,.18), transparent 55%),
+        #191919;
+    border: 1px solid rgba(214,168,60,.45);
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(0,0,0,.35);
+    overflow: hidden;
+}
+
+.club-card-content {
+    max-width: 650px;
+}
+
+.club-label {
+    color: #e8bd55;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.club-card h3 {
+    color: #fff;
+    font-size: clamp(25px, 4vw, 38px);
+    margin: 18px 0;
+    font-weight: 900;
+}
+
+.club-card p {
+    color: #bbb;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.club-trophy {
+    font-size: clamp(75px, 10vw, 125px);
+    filter: drop-shadow(0 0 20px rgba(232,189,85,.35));
+}
+
+/* BOTÓN VIP */
+
+.club-button {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    margin-top: 24px;
+    padding: 18px 35px;
+    overflow: hidden;
+    isolation: isolate;
+    background: linear-gradient(
+        135deg,
+        #75000b 0%,
+        #ed2635 45%,
+        #a60012 100%
+    );
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    border: 1.5px solid #e8bd55;
+    border-radius: 12px;
+    box-shadow:
+        0 6px 20px rgba(237,38,53,.35),
+        0 0 18px rgba(232,189,85,.18);
+    transition: all .35s ease;
+}
+
+.club-button::before {
+    content: "🏆";
+    font-size: 21px;
+    position: relative;
+    z-index: 2;
+    transition: transform .35s ease;
+}
+
+.club-button::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: -120%;
+    width: 65%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.4),
+        transparent
+    );
+    transform: skewX(-25deg);
+    transition: left .65s ease;
+}
+
+.club-button:hover {
+    color: #fff;
+    transform: translateY(-5px) scale(1.03);
+    border-color: #fff0ad;
+    box-shadow:
+        0 10px 30px rgba(237,38,53,.5),
+        0 0 25px rgba(232,189,85,.35);
+}
+
+.club-button:hover::before {
+    transform: rotate(-12deg) scale(1.2);
+}
+
+.club-button:hover::after {
+    left: 150%;
+}
+
+.club-button:active {
+    transform: scale(.96);
+}
+
+.club-button:focus-visible {
+    outline: 3px solid #fff0ad;
+    outline-offset: 5px;
+}
+
+/* BENEFICIOS */
+
+.club-benefits {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin: 35px 0;
+}
+
+.club-benefit {
+    padding: 35px 20px;
+    background: #1b1b1b;
+    border: 1px solid #333;
+    border-radius: 14px;
+    transition: .3s ease;
+}
+
+.club-benefit:hover {
+    transform: translateY(-7px);
+    border-color: #d6a83c;
+    box-shadow: 0 10px 25px rgba(0,0,0,.3);
+}
+
+.club-icon {
+    display: inline-block;
+    font-size: 38px;
+    margin-bottom: 18px;
+    transition: transform .3s ease;
+}
+
+.club-benefit:hover .club-icon {
+    transform: scale(1.2);
+}
+
+.club-benefit h3 {
+    background: linear-gradient(
+        120deg,
+        #fff2b0,
+        #d6a83c,
+        #fff4c2,
+        #b8860b
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: #e8bd55;
+    font-size: 22px;
+    font-weight: 900;
+    margin-bottom: 12px;
+    text-shadow: 0 0 18px rgba(230,185,75,.15);
+}
+
+.club-benefit p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.club-featured {
+    border: 1px solid #d6a83c;
+    box-shadow: 0 0 22px rgba(214,168,60,.13);
+}
+
+.club-featured .club-icon {
+    filter: drop-shadow(0 0 9px rgba(255,205,80,.5));
+}
+
+/* RANKING */
+
+.club-ranking {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 35px;
+    margin-top: 35px;
+    text-align: left;
+    background: #191919;
+    border: 1px solid #39312a;
+    border-left: 4px solid #d6a83c;
+    border-radius: 12px;
+}
+
+.club-ranking h3 {
+    color: #fff;
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.club-ranking p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.club-ranking-icon {
+    font-size: 55px;
+    filter: drop-shadow(0 0 12px rgba(214,168,60,.3));
+}
+
+.club-note {
+    color: #777;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-top: 25px;
+}
+
+/* RESPONSIVE CLUB DIMAIKY */
+
+@media (max-width: 700px) {
+    .club-section {
+        padding: 75px 6%;
+    }
+
+    .club-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 22px;
+    }
+
+    .club-benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .club-ranking {
+        padding: 25px 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .club-button {
+        width: 100%;
+        padding: 17px 15px;
+        font-size: 12px;
+        letter-spacing: 1.5px;
+    }
+
+    .club-ranking-icon {
+        font-size: 38px;
+    }
+
+    .club-ranking h3 {
+        font-size: 19px;
+    }
+}
